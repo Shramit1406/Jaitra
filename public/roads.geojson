@@ -1,0 +1,92 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "road_1",
+      "properties": {
+        "name": "Main Street",
+        "congestion": "low",
+        "incidents": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [0, 0],
+          [0.01, 0.005],
+          [0.02, 0.01]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "road_2",
+      "properties": {
+        "name": "Central Avenue",
+        "congestion": "medium",
+        "incidents": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [0.005, -0.01],
+          [0.01, 0.005],
+          [0.015, 0.02]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "road_3",
+      "properties": {
+        "name": "Downtown Boulevard",
+        "congestion": "high",
+        "incidents": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-0.01, 0.008],
+          [-0.005, 0.01],
+          [0, 0.012],
+          [0.005, 0.014]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "road_4",
+      "properties": {
+        "name": "Park Road",
+        "congestion": "low",
+        "incidents": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [0.01, -0.01],
+          [0.015, -0.005],
+          [0.02, 0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "road_5",
+      "properties": {
+        "name": "Airport Road",
+        "congestion": "medium",
+        "incidents": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-0.015, -0.01],
+          [-0.01, -0.005],
+          [-0.005, 0],
+          [0, 0.005]
+        ]
+      }
+    }
+  ]
+}
